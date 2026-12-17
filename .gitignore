@@ -1,0 +1,13 @@
+.env
+.env.*
+*.log
+*.tmp
+*.swp
+*.sql
+*.sql.gz
+*.dump
+*.sqlite
+*.db
+Thumbs.db
+.DS_Store
+desktop.ini
